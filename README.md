@@ -2,14 +2,14 @@
 AML studies
 
 NVM
-
+```bash
 git clone https://github.com/nvm-sh/nvm.git ~/.nvm
 git -C ~/.nvm checkout v0.40.8
 cat >> ~/.zshrc <<'EOF'
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 EOF
-
+```
 
 setttibg up ssh
 
