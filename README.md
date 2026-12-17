@@ -1,6 +1,11 @@
 # sample_study_notes_25
 AML studies
 
+export PYENV_ROOT="$HOME/.pyenv"
+[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
+eval "$(pyenv init - zsh)"
+
+
 tests/services/test_report_definition_service.py:
 
 ```python
