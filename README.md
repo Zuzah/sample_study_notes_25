@@ -1,6 +1,42 @@
 # sample_study_notes_25
 AML studies
 
+setttibg up ssh
+
+Set up your SSH key
+
+1. Set your Git identity and check for an existing key
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "you@your-work-domain"
+ls ~/.ssh/*.pub
+```
+2. Create the key. Press Enter for the default location, then set a passphrase.
+
+```bash
+ssh-keygen -t ed25519 -C "you@your-work-domain"
+```
+
+3. Save the passphrase in your Mac's keychain. Run nano ~/.ssh/config and add:
+
+```bash
+Host github.com
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_ed25519
+```
+
+4. Run
+
+ssh-add --apple-use-keychain ~/.ssh/id_ed25519
+pbcopy < ~/.ssh/id_ed25519.pub
+
+5. add to GitHub 
+
+
+
+
 1. 
 git clone https://github.com/pyenv/pyenv.git ~/.pyenv
 
