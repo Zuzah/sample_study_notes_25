@@ -1,6 +1,16 @@
 # sample_study_notes_25
 AML studies
 
+NVM
+
+git clone https://github.com/nvm-sh/nvm.git ~/.nvm
+git -C ~/.nvm checkout v0.40.8
+cat >> ~/.zshrc <<'EOF'
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+EOF
+
+
 setttibg up ssh
 
 Set up your SSH key
