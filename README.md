@@ -2,6 +2,8 @@
 AML studies
 
 1. 
+git clone https://github.com/pyenv/pyenv.git ~/.pyenv
+
 export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 
 2. 
